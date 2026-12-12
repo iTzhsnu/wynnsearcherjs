@@ -63,7 +63,7 @@ export class ItemUI extends AItemUI {
             let addSpace = false;
             for (let i = 9; 118 >= i; ++i) {
                 if (i === 65 || i === 64 || i === 43 
-                    || (35 >= i && i >= 29) 
+                    || (34 >= i && i >= 29) 
                     || (22 >= i && i >= 18)) continue;
 
                 const minValue = item.getIdValue(i, min);

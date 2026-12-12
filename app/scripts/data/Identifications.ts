@@ -229,8 +229,8 @@ export const ids: Identifications[] = [
     { displayName: "", itemName: "total_air_spell_dps", ingName: "", displaySp: "", idType: typeSum, itemFieldPos: "", ingFieldPos: "", sumIds: 43 },
     { displayName: "", itemName: "raw_spell_costs", ingName: "", displaySp: "", idType: typeSum, itemFieldPos: "", ingFieldPos: "", sumIds: 44 },
     { displayName: "", itemName: "spell_costs", ingName: "", displaySp: "", idType: typeSum, itemFieldPos: "", ingFieldPos: "", sumIds: 45 },
-    { displayName: "", itemName: "damage_appropriate", ingName: "", displaySp: "", idType: typeSum, itemFieldPos: "", ingFieldPos: "", sumIds: 46 },
-    { displayName: "", itemName: "damage_appropriate", ingName: "", displaySp: "", idType: typeSum, itemFieldPos: "", ingFieldPos: "", sumIds: 47 },
+    { displayName: "", itemName: "damage_appropriate", ingName: "damage_appropriate", displaySp: "", idType: typeSum, itemFieldPos: "", ingFieldPos: "", sumIds: 46 },
+    { displayName: "", itemName: "damage_appropriate", ingName: "damage_appropriate", displaySp: "", idType: typeSum, itemFieldPos: "", ingFieldPos: "", sumIds: 47 },
 
     // 197 to 200
     { displayName: "", itemName: "gatherSpeed", ingName: "", displaySp: "", idType: typeInt, itemFieldPos: "", ingFieldPos: "", sumIds: -1},
