@@ -93,7 +93,7 @@ export class Item extends AItem {
                                 for (let i = 0; keys.length > i; ++i) {
                                     if (filterMin.length > 0 && keys[i].toLowerCase().includes(filterMin.toLowerCase())) {
                                         return true;
-                                    } else if (filterMin.length > 0) {
+                                    } else if (filterMax.length > 0) {
                                         const val = values[i];
                                         if (typeof val === "string" && val !== null && val.toLowerCase().includes(filterMax.toLowerCase())) {
                                             return true;
