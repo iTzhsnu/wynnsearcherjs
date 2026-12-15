@@ -87,14 +87,17 @@ export class Item extends AItem {
 
                     } else if (idNum === majorIdPos) { // If Major ID
                         if (filterMin.length > 0 || filterMax.length > 0) {
-                            let filterName = filterMax;
-                            if (filterMin.length > 0) filterName = filterMin;
-
                             if (typeof j === "object" && !Array.isArray(j)) {
                                 const keys = Object.keys(j);
+                                const values = Object.values(j);
                                 for (let i = 0; keys.length > i; ++i) {
-                                    if (keys[i].toLowerCase().includes(filterName.toLowerCase())) {
+                                    if (keys[i].toLowerCase().includes(filterMin.toLowerCase())) {
                                         return true;
+                                    } else {
+                                        const val = values[i];
+                                        if (typeof val === "string" && val !== null && val.toLowerCase().includes(filterMax.toLowerCase())) {
+                                            return true;
+                                        }
                                     }
                                 }
                             }
