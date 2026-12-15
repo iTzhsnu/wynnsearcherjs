@@ -91,9 +91,9 @@ export class Item extends AItem {
                                 const keys = Object.keys(j);
                                 const values = Object.values(j);
                                 for (let i = 0; keys.length > i; ++i) {
-                                    if (keys[i].toLowerCase().includes(filterMin.toLowerCase())) {
+                                    if (filterMin.length > 0 && keys[i].toLowerCase().includes(filterMin.toLowerCase())) {
                                         return true;
-                                    } else {
+                                    } else if (filterMin.length > 0) {
                                         const val = values[i];
                                         if (typeof val === "string" && val !== null && val.toLowerCase().includes(filterMax.toLowerCase())) {
                                             return true;
