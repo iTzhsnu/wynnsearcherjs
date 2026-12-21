@@ -7,7 +7,7 @@
 .main {
   background: white;
   border-radius: 5px;
-  overflow: hidden;
+  overflow:visible;
   box-shadow: 0 10px 30px rgba(0,0,0,0.4);
 }
 
