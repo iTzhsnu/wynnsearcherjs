@@ -124,14 +124,14 @@ export function allTypeToggle() {
         }
 }
 
-export function idNameFromOmission(e: HTMLInputElement) {
-    const idName = omitIdMap.get(e.value.toLowerCase());
+export function idNameFromAbbreviation(e: HTMLInputElement) {
+    const idName = IdAbbreviationMap.get(e.value.toLowerCase());
     if (idName !== undefined) {
         e.value = idName;
     }
 }
 
-const omitIdMap = new Map<string, string>([
+export const IdAbbreviationMap = new Map<string, string>([
     ["str", "Strength"],
     ["dex", "Dexterity"],
     ["int", "Intelligence"],

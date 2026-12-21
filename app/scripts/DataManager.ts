@@ -1,9 +1,11 @@
 import { Ingredient } from "./data/Ingredient";
-import { Item } from "./data/Item"
+import { Item } from "./data/Item";
+import { setTooltip } from "./utils/DataUtils";
+import { IdAbbreviationMap } from "./ui/filterUIManager";
 
-import equipmentsJson from "../json/equip_and_weapons.json"
-import ingredientsJson from "../json/ingredients.json"
-import othersJson from "../json/other_items.json"
+import equipmentsJson from "../json/equip_and_weapons.json";
+import ingredientsJson from "../json/ingredients.json";
+import othersJson from "../json/other_items.json";
 
 
 // Main Data
@@ -96,6 +98,7 @@ export function InitializeData(): boolean {
         setItemData();
         setIngData();
         setOthersData();
+        setHelpData();
         
         return true;
     }
@@ -105,7 +108,7 @@ export function InitializeData(): boolean {
 
 function loadWynnItems(): boolean {
     if (wynnItems.length > 0 || wynnIngs.length > 0 || wynnOthersItems.length > 0) return false;
-
+    
     const equipJsons = equipmentsJson.items;
     const ingJsons = ingredientsJson.items;
     const othJsons = othersJson.items;
@@ -252,4 +255,21 @@ function setOthersData(): void {
                 break;
         }
     }
+}
+
+function setHelpData(): void {
+    const helpTip = <HTMLSpanElement>document.getElementById("help-tooltip");
+    const helpTipText = <HTMLSpanElement>document.getElementById("help-tooltip-text");
+    const text: string[] = [];
+
+    const keys = IdAbbreviationMap.keys;
+    const values = IdAbbreviationMap.values;
+
+    text.push("List of ID name abbreviations:");
+
+    for (let i = 0; keys.length > i; ++i) {
+        text.push(keys + " = " + values);
+    }
+
+    setTooltip(helpTip, helpTipText, text);
 }

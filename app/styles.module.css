@@ -151,6 +151,23 @@
   border-bottom: 7px solid #333;
 }
 
+.help_ui {
+  width: 30px;
+  height: 30px;
+  border: 1px solid;
+  border-radius: 10px;
+  border-color: silver;
+  background: lightcyan;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.help_ui:hover .tooltip_text {
+  opacity: 1;
+  visibility: visible;
+}
+
 .reset_filter_button {
   width: 100px;
   height: 30px;
