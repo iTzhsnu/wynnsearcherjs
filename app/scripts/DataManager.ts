@@ -262,13 +262,13 @@ function setHelpData(): void {
     const helpTipText = <HTMLSpanElement>document.getElementById("help-tooltip-text");
     const text: string[] = [];
 
-    const keys = IdAbbreviationMap.keys;
-    const values = IdAbbreviationMap.values;
+    const keys = IdAbbreviationMap.keys().toArray();
+    const values = IdAbbreviationMap.values().toArray();
 
     text.push("List of ID name abbreviations:");
 
     for (let i = 0; keys.length > i; ++i) {
-        text.push(keys + " = " + values);
+        text.push(keys[i] + " = " + values[i]);
     }
 
     setTooltip(helpTip, helpTipText, text);
