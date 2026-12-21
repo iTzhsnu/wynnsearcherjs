@@ -3,7 +3,7 @@
 import styles from "./styles.module.css";
 import { useEffect } from 'react';
 import { InitializeData } from "./scripts/DataManager";
-import { changeItemType, changeTomeType, typeEquip, typeIng, typeOthers, resetFilter, allTypeToggle } from "./scripts/ui/filterUIManager";
+import { changeItemType, changeTomeType, typeEquip, typeIng, typeOthers, resetFilter, allTypeToggle, idNameFromOmission } from "./scripts/ui/filterUIManager";
 import { search } from "./scripts/Search";
 
 export default function Home() {
@@ -94,13 +94,13 @@ export default function Home() {
 
                 <div>
                     Sort:
-                    <input id="id-box-11" list="ids" className={styles.ids_box} style={{ marginLeft: "clamp(0px, 19px, 19px)"}} />
+                    <input id="id-box-11" list="ids" className={styles.ids_box} style={{ marginLeft: "clamp(0px, 19px, 19px)"}} onBlur={(e) => {idNameFromOmission(e.target)}} />
                     +
-                    <input id="id-box-12" list="ids" className={styles.ids_box} />
+                    <input id="id-box-12" list="ids" className={styles.ids_box} onBlur={(e) => {idNameFromOmission(e.target)}} />
                     +
-                    <input id="id-box-13" list="ids" className={styles.ids_box} />
+                    <input id="id-box-13" list="ids" className={styles.ids_box} onBlur={(e) => {idNameFromOmission(e.target)}} />
                     +
-                    <input id="id-box-14" list="ids" className={styles.ids_box} />
+                    <input id="id-box-14" list="ids" className={styles.ids_box} onBlur={(e) => {idNameFromOmission(e.target)}} />
                 </div>
                 <div>
                     <select className={styles.sort_type} id="sort-type">
@@ -115,13 +115,13 @@ export default function Home() {
 
                 <div>
                     Filter 1:
-                    <input id="id-box-21" list="ids" className={styles.ids_box} />
+                    <input id="id-box-21" list="ids" className={styles.ids_box} onBlur={(e) => {idNameFromOmission(e.target)}} />
                     +
-                    <input id="id-box-22" list="ids" className={styles.ids_box} />
+                    <input id="id-box-22" list="ids" className={styles.ids_box} onBlur={(e) => {idNameFromOmission(e.target)}} />
                     +
-                    <input id="id-box-23" list="ids" className={styles.ids_box} />
+                    <input id="id-box-23" list="ids" className={styles.ids_box} onBlur={(e) => {idNameFromOmission(e.target)}} />
                     +
-                    <input id="id-box-24" list="ids" className={styles.ids_box} />
+                    <input id="id-box-24" list="ids" className={styles.ids_box} onBlur={(e) => {idNameFromOmission(e.target)}} />
                 </div>
                 <div>
                     <input id="id-range-min-2" className={styles.ids_range} />
@@ -131,13 +131,13 @@ export default function Home() {
 
                 <div>
                     Filter 2:
-                    <input id="id-box-31" list="ids" className={styles.ids_box} />
+                    <input id="id-box-31" list="ids" className={styles.ids_box} onBlur={(e) => {idNameFromOmission(e.target)}} />
                     +
-                    <input id="id-box-32" list="ids" className={styles.ids_box} />
+                    <input id="id-box-32" list="ids" className={styles.ids_box} onBlur={(e) => {idNameFromOmission(e.target)}} />
                     +
-                    <input id="id-box-33" list="ids" className={styles.ids_box} />
+                    <input id="id-box-33" list="ids" className={styles.ids_box} onBlur={(e) => {idNameFromOmission(e.target)}} />
                     +
-                    <input id="id-box-34" list="ids" className={styles.ids_box} />
+                    <input id="id-box-34" list="ids" className={styles.ids_box} onBlur={(e) => {idNameFromOmission(e.target)}} />
                 </div>
                 <div>
                     <input id="id-range-min-3" className={styles.ids_range} />
@@ -147,13 +147,13 @@ export default function Home() {
 
                 <div>
                     Filter 3:
-                    <input id="id-box-41" list="ids" className={styles.ids_box} />
+                    <input id="id-box-41" list="ids" className={styles.ids_box} onBlur={(e) => {idNameFromOmission(e.target)}} />
                     +
-                    <input id="id-box-42" list="ids" className={styles.ids_box} />
+                    <input id="id-box-42" list="ids" className={styles.ids_box} onBlur={(e) => {idNameFromOmission(e.target)}} />
                     +
-                    <input id="id-box-43" list="ids" className={styles.ids_box} />
+                    <input id="id-box-43" list="ids" className={styles.ids_box} onBlur={(e) => {idNameFromOmission(e.target)}} />
                     +
-                    <input id="id-box-44" list="ids" className={styles.ids_box} />
+                    <input id="id-box-44" list="ids" className={styles.ids_box} onBlur={(e) => {idNameFromOmission(e.target)}} />
                 </div>
                 <div className={styles.id_range_and_util}>
                     <input id="id-range-min-4" className={styles.ids_range} />
@@ -367,6 +367,35 @@ export default function Home() {
                     <option value="Sum (Total Air Spell DPS)"></option>
                     <option value="Sum (Raw Spell Costs)"></option>
                     <option value="Sum (Spell Costs %)"></option>
+
+                    <option value="str"></option>
+                    <option value="dex"></option>
+                    <option value="int"></option>
+                    <option value="def"></option>
+                    <option value="agi"></option>
+                    <option value="sdp"></option>
+                    <option value="rsd"></option>
+                    <option value="sdr"></option>
+                    <option value="ndp"></option>
+                    <option value="edp"></option>
+                    <option value="tdp"></option>
+                    <option value="wdp"></option>
+                    <option value="fdp"></option>
+                    <option value="adp"></option>
+                    <option value="mr"></option>
+                    <option value="ms"></option>
+                    <option value="ls"></option>
+                    <option value="hpr"></option>
+                    <option value="hprp"></option>
+                    <option value="1st"></option>
+                    <option value="2nd"></option>
+                    <option value="3rd"></option>
+                    <option value="4th"></option>
+                    <option value="1stp"></option>
+                    <option value="2ndp"></option>
+                    <option value="3rdp"></option>
+                    <option value="4thp"></option>
+                    <option value="ws"></option>
                 </datalist>
 
                 <div className={styles.result_box} id="result-box">

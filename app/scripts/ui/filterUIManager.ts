@@ -123,3 +123,41 @@ export function allTypeToggle() {
             input.checked = !checked;
         }
 }
+
+export function idNameFromOmission(e: HTMLInputElement) {
+    const idName = omitIdMap.get(e.value.toLowerCase());
+    if (idName !== undefined) {
+        e.value = idName;
+    }
+}
+
+const omitIdMap = new Map<string, string>([
+    ["str", "Strength"],
+    ["dex", "Dexterity"],
+    ["int", "Intelligence"],
+    ["def", "Defense"],
+    ["agi", "Agility"],
+    ["sdp", "Spell Damage %"],
+    ["rsd", "Raw Spell Damage"],
+    ["sdr", "Raw Spell Damage"],
+    ["ndp", "Neutral Damage %"],
+    ["edp", "Earth Damage %"],
+    ["tdp", "Thunder Damage %"],
+    ["wdp", "Water Damage %"],
+    ["fdp", "Fire Damage %"],
+    ["adp", "Air Damage %"],
+    ["mr", "Mana Regen"],
+    ["ms", "Mana Steal"],
+    ["ls", "Life Steal"],
+    ["hpr", "Raw Health Regen"],
+    ["hprp", "Health Regen %"],
+    ["1st", "1st Spell Cost Raw"],
+    ["2nd", "2nd Spell Cost Raw"],
+    ["3rd", "3rd Spell Cost Raw"],
+    ["4th", "4th Spell Cost Raw"],
+    ["1stp", "1st Spell Cost %"],
+    ["2ndp", "2nd Spell Cost %"],
+    ["3rdp", "3rd Spell Cost %"],
+    ["4thp", "4th Spell Cost %"],
+    ["ws", "Walk Speed"]
+]);
