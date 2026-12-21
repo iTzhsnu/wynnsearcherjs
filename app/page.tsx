@@ -396,6 +396,20 @@ export default function Home() {
                     <option value="3rdp"></option>
                     <option value="4thp"></option>
                     <option value="ws"></option>
+                    <option value="strr"></option>
+                    <option value="dexr"></option>
+                    <option value="intr"></option>
+                    <option value="defr"></option>
+                    <option value="agir"></option>
+                    <option value="eff"></option>
+                    <option value="effa"></option>
+                    <option value="effu"></option>
+                    <option value="effr"></option>
+                    <option value="effl"></option>
+                    <option value="efft"></option>
+                    <option value="effnt"></option>
+                    <option value="durb"></option>
+                    <option value="durt"></option>
                 </datalist>
 
                 <div className={styles.result_box} id="result-box">

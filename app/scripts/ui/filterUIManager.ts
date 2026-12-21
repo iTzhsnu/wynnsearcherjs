@@ -159,5 +159,19 @@ const omitIdMap = new Map<string, string>([
     ["2ndp", "2nd Spell Cost %"],
     ["3rdp", "3rd Spell Cost %"],
     ["4thp", "4th Spell Cost %"],
-    ["ws", "Walk Speed"]
+    ["ws", "Walk Speed"],
+    ["strr", "Strength Req"],
+    ["dexr", "Dexterity Req"],
+    ["intr", "Intelligence Req"],
+    ["defr", "Defense Req"],
+    ["agir", "Agility Req"],
+    ["eff", "Ingredient Effectiveness"],
+    ["effa", "Ingredient Effectiveness (Above)"],
+    ["effu", "Ingredient Effectiveness (Under)"],
+    ["effr", "Ingredient Effectiveness (Right)"],
+    ["effl", "Ingredient Effectiveness (Left)"],
+    ["efft", "Ingredient Effectiveness (Touching)"],
+    ["effnt", "Ingredient Effectiveness (Not Touching)"],
+    ["durb", "Durability"],
+    ["durt", "Duration"]
 ]);
