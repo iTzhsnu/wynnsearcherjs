@@ -109,6 +109,6 @@ export class IngUI extends AItemUI {
         item.setHowToObtainTooltip(this.base, ingManualDrop);
 
         // Sort Value
-        this.applyDisplayData("Sort Value: " + item.filterMaxValues[0]);
+        this.applyDisplayData("Sort Value: " + item.sortValue);
     }
 }

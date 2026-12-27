@@ -143,6 +143,6 @@ export class OthersUI extends AItemUI {
         item.setHowToObtainTooltip(this.base, othersManualDrop);
 
         // Sort Value
-        this.applyDisplayData("Sort Value: " + item.filterMaxValues[0]);
+        this.applyDisplayData("Sort Value: " + item.sortValue);
     }
 }

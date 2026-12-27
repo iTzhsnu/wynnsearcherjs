@@ -13,6 +13,7 @@ export abstract class AItem {
     protected readonly json: JSONValueEx;
     public readonly filterMinValues: number[] = [0, 0, 0, 0];
     public readonly filterMaxValues: number[] = [0, 0, 0, 0];
+    public sortValue: number = 0;
 
     public constructor(json: JSONValueEx) {
         this.json = json;
@@ -42,7 +43,17 @@ export abstract class AItem {
                                 return AItem.getBaseId(j2[max]);
                             }
                         } else { // have ID range
-                            if (typeof j2[sortType] === "number") return j2[sortType];
+                            if (typeof j2[sortType] === "number") {
+                                if (AItem.isReversedId(idNum)) {
+                                    if (sortType === max) {
+                                        if (typeof j2[min] === "number") return j2[min];
+                                    } else {
+                                        if (typeof j2[max] === "number") return j2[max];
+                                    }
+                                }
+                                
+                                return j2[sortType];
+                            }
                         }
                     } else if (typeof j[idName] === "number") {
                         return j[idName];

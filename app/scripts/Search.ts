@@ -425,13 +425,20 @@ function filter(itemType: string, howToObtain: JSONValueEx): void {
 }
 
 function setSortedDisplay(itemType: string): void {
-    if ((<HTMLSelectElement>document.getElementById("sort-type")).value === max) {
+    const sortType = (<HTMLSelectElement>document.getElementById("sort-type")).value;
+    if (sortType === max) {
         foundItems.sort(compareIdMax);
     } else {
         foundItems.sort(compareIdMin);
     }
 
     for (const item of foundItems) {
+        if (sortType === max) {
+            item.sortValue = item.filterMaxValues[0];
+        } else {
+            item.sortValue = item.filterMinValues[0];
+        }
+
         switch (itemType) {
             case typeEquip:
                 displayedElems.push(new ItemUI(item));
